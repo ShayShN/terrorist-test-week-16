@@ -24,7 +24,7 @@ function App() {
 
 
   return (
-    <div className='flex flex-col'>
+    <div className='flex flex-col '>
       <Header></Header>
       <Nav></Nav>
       <SearchInput input1={searchUserInput} input2={searchUserInput} input3={searchUserInput} btn1={searchUserBtn}></SearchInput>
