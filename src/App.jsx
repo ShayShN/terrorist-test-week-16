@@ -14,7 +14,7 @@ function App() {
   const [terrorists, setTerrorist] = useState(data);
 
   const searchUserInput = (e) => {
-    setTerrorist(data.filter(terrorist => terrorist.name.includes(e.target.value) || terrorist.attacksCount >= Number(e.target.value) || terrorist.status.includes(e.target.value)))
+    setTerrorist(data.filter(terrorist => terrorist.name.includes(e.target.value) || terrorist.attacksCount === Number(e.target.value) || terrorist.status.includes(e.target.value)))
   }
 
   const searchUserBtn = () => {
@@ -24,7 +24,7 @@ function App() {
 
 
   return (
-    <div className='flex flex-col '>
+    <div className='flex flex-col  bg-cyan-50'>
       <Header></Header>
       <Nav></Nav>
       <SearchInput input1={searchUserInput} input2={searchUserInput} input3={searchUserInput} btn1={searchUserBtn}></SearchInput>
