@@ -18,7 +18,7 @@ function App() {
   }
 
   const searchUserBtn = () => {
-    const maxAttack = 28
+    const maxAttack = 30
     setTerrorist(data.filter(terrorist => terrorist.status.includes("active") && terrorist.attacksCount === maxAttack && terrorist.imageUrl))
   }
 
